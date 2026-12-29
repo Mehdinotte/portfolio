@@ -15,7 +15,7 @@ Ouvrir `index.html` dans un navigateur. Aucun serveur ou module à installer.
 
 ## Évolution
 
-Les prochaines réalisations seront ajoutées une fois finalisées et documentées. Chaque fiche présentera le besoin, les technologies, la démarche, le résultat et les liens utiles. Ne pas publier de données privées ou de code non autorisé.
+Les prochaines réalisations seront ajoutées une fois finalisées et documentées. Chaque fiche présentera le besoin, les technologies, la démarche, le résultat et les liens utiles.
 
 ## Publication
 
